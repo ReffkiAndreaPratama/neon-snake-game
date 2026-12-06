@@ -1,0 +1,11 @@
+Aset di folder ini (semua CC0 / public domain):
+
+- Ikon buah (apple, banana, cherry, coconut, grape, strawberry, pineapple, blackberry)
+  Sumber: "Pixel fruit pack" - https://opengameart.org/content/pixel-fruit-pack
+  Lisensi: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+- wallpaper.png
+  Sumber: "Assets Free: Backgrounds of Fruit & Sprites" - https://opengameart.org/content/assets-free-backgrounds-of-fruit-sprites
+  Lisensi: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Ikon buah di-crop dan diperkecil ke 64x64 untuk proyek ini.
