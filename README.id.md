@@ -6,6 +6,8 @@ Godot 4.7, targeting HTML5 so it can be played on a phone browser.
 
 ![Gameplay](docs/screenshot-gameplay.png)
 
+**Main di browser:** https://reffkiandreapratama.github.io/neon-snake-game/
+
 Bahasa Indonesia: [README.id.md](README.id.md)
 
 ## Features
