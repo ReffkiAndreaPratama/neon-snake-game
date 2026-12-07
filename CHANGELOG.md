@@ -4,6 +4,12 @@ All notable changes to Neon Snake are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and this project uses [Semantic Versioning](https://semver.org/).
 
+## 1.0.1 - 2026-12-06
+
+### Changed
+
+- README links the playable GitHub Pages build.
+
 ## 1.0.0 - 2026-12-06
 
 First public release.
